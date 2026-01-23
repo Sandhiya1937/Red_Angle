@@ -1,184 +1,157 @@
-CRM TOOL
-Overview
+#  CRM Platform
+
+## Overview
 It is a full-stack CRM and business management web application designed to streamline operations for small and medium businesses. The platform provides comprehensive tools for lead management, client relationship tracking, project workflows, invoicing, and team collaboration through intuitive, role-based dashboards and real-time business analytics.
 
 This project demonstrates production-level full-stack development covering modern frontend architecture, scalable backend APIs, secure authentication, PostgreSQL database optimization, and seamless deployment workflows.
 
-Tech Stack
+---
 
-Frontend
+## Tech Stack
 
-React.js + TypeScript
+### Frontend
+- React.js + TypeScript  
+- Vite (build tool)  
+- Tailwind CSS  
+- shadcn/ui components  
+- React Query (data fetching)  
 
-Vite (build tool)
+---
 
-Tailwind CSS
+### Backend
+- Node.js + Express.js  
+- TypeScript  
+- JWT Authentication  
+- Zod (schema validation)  
+- CORS  
 
-shadcn/ui components
+---
 
-React Query (data fetching)
+### Database
+- PostgreSQL  
+- Prisma ORM  
+- Database migrations  
 
-Backend
+---
 
-Node.js + Express.js
+## Core Functionality
 
-TypeScript
+### Secure Authentication & Authorization
+- JWT-based protected routes  
+- Role-based access (Admin, Manager, Team)  
+- Password hashing with bcrypt  
+- Refresh token implementation  
 
-JWT Authentication
+---
 
-Zod (schema validation)
+### Lead Management
+- Multi-stage sales pipeline (Kanban view)  
+- Lead capture from multiple sources  
+- Automated follow-up workflows  
+- Lead scoring and assignment rules  
+- Conversion analytics  
 
-CORS
+---
 
-Database
+### Client 360° Relationship View
+- Complete client profiles  
+- Interaction history timeline  
+- Custom fields and segmentation  
+- Link projects, invoices, communications  
 
-PostgreSQL
+---
 
-Prisma ORM 
+### Project & Task Management
+- Task assignment and deadlines  
+- Progress tracking with status updates  
+- Team workload balancing  
+- Time tracking for billable hours  
 
-Database migrations
+---
 
+### Invoicing & Billing
+- Professional PDF invoice generation  
+- Recurring billing setup  
+- Payment status tracking  
+- Revenue reports and forecasts  
 
-Core Functionality:
+---
 
-Secure Authentication & Authorization
+### Business Analytics
+- Real-time dashboard metrics  
+- Revenue trends and forecasts  
+- Team performance tracking  
+- Lead conversion analytics  
 
-JWT-based protected routes
+---
 
-Role-based access (Admin, Manager, Team)
+### Team Collaboration
+- Real-time notifications  
+- In-app comments and mentions  
+- Activity feeds  
+- Role-based permissions  
 
-Password hashing with bcrypt
+---
 
-Refresh token implementation
+### Development & Tooling
+- Pre-commit hooks with Husky and lint-staged  
+- ESLint + Prettier code formatting  
+- End-to-end type checking across FE/BE  
+- API documentation with Swagger/OpenAPI  
 
-Lead Management
+---
 
-Multi-stage sales pipeline (Kanban view)
-
-Lead capture from multiple sources
-
-Automated follow-up workflows
-
-Lead scoring and assignment rules
-
-Conversion analytics
-
-Client 360° Relationship View
-
-Complete client profiles
-
-Interaction history timeline
-
-Custom fields and segmentation
-
-Link projects, invoices, communications
-
-Project & Task Management
-
-Task assignment and deadlines
-
-Progress tracking with status updates
-
-Team workload balancing
-
-Time tracking for billable hours
-
-Invoicing & Billing
-
-Professional PDF invoice generation
-
-Recurring billing setup
-
-Payment status tracking
-
-Revenue reports and forecasts
-
-Business Analytics
-
-Real-time dashboard metrics
-
-Revenue trends and forecasts
-
-Team performance tracking
-
-Lead conversion analytics
-
-Team Collaboration
-
-Real-time notifications
-
-In-app comments and mentions
-
-Activity feeds
-
-Role-based permissions
-
-Pre-commit hooks with Husky and lint-staged
-
-ESLint + Prettier code formatting
-
-End-to-end type checking across FE/BE
-
-API documentation with Swagger/OpenAPI
-
-Installation
+## Installation
 To set up the project locally, follow these steps:
 
-Clone the repository:
+### Clone the repository
 
-bash
 git clone https://github.com/Sandhiya1937/Red_Angle.git
-Navigate to the project directory:
-
-bash
 cd Red_Angle
-Install backend dependencies:
-
-bash
 cd backend
 npm install
 cp .env.example .env
-Install frontend dependencies:
-
-bash
 cd ../frontend
 npm install
-Setup PostgreSQL database:
-
-bash
 # Create database
 createdb red_angle_dev
 
 # Run migrations
 npm run db:migrate
-Run the application:
-
-bash
 # Backend (separate terminal)
 cd backend
 npm run dev
 
-# Frontend (separate terminal)  
+# Frontend (separate terminal)
 cd frontend
 npm run dev
-Usage
+
 Frontend: http://localhost:3000
+
 Backend API: http://localhost:5000
 
-Future Enhancements
-Advanced analytics with data visualization
+###Future Enhancements
 
-Email automation and notification system
+-Advanced analytics with data visualization
 
-Invoice export (PDF/Excel)
+-Email automation and notification system
 
-Mobile app (React Native)
+-Invoice export (PDF/Excel)
 
-Advanced role-based permissions
+-Mobile app (React Native)
 
-Integration with payment gateways
+-Advanced role-based permissions
 
-Calendar and scheduling module
+-Integration with payment gateways
 
-Hashtags
+-Calendar and scheduling module
+
+-Pre production module
+
+---
+
+###Hashtags
+
 #FullStackDevelopment #ReactJS #NodeJS #PostgreSQL #TypeScript #CRM #BusinessManagement #TailwindCSS #SaaS
+
+
