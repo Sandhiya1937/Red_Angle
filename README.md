@@ -1,4 +1,4 @@
-
+CRM TOOL
 Overview
 It is a full-stack CRM and business management web application designed to streamline operations for small and medium businesses. The platform provides comprehensive tools for lead management, client relationship tracking, project workflows, invoicing, and team collaboration through intuitive, role-based dashboards and real-time business analytics.
 
