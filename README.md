@@ -113,16 +113,18 @@ npm install
 cp .env.example .env
 cd ../frontend
 npm install
-# Create database
+
+### Create database
 createdb red_angle_dev
 
-# Run migrations
+### Run migrations
 npm run db:migrate
-# Backend (separate terminal)
+
+### Backend (separate terminal)
 cd backend
 npm run dev
 
-# Frontend (separate terminal)
+### Frontend (separate terminal)
 cd frontend
 npm run dev
 
@@ -130,27 +132,27 @@ Frontend: http://localhost:3000
 
 Backend API: http://localhost:5000
 
-###Future Enhancements
+### Future Enhancements
 
--Advanced analytics with data visualization
+- Advanced analytics with data visualization
 
--Email automation and notification system
+- Email automation and notification system
 
--Invoice export (PDF/Excel)
+- Invoice export (PDF/Excel)
 
--Mobile app (React Native)
+- Mobile app (React Native)
 
--Advanced role-based permissions
+- Advanced role-based permissions
 
--Integration with payment gateways
+- Integration with payment gateways
 
--Calendar and scheduling module
+- Calendar and scheduling module
 
--Pre production module
+- Pre production module
 
 ---
 
-###Hashtags
+### Hashtags
 
 #FullStackDevelopment #ReactJS #NodeJS #PostgreSQL #TypeScript #CRM #BusinessManagement #TailwindCSS #SaaS
 
